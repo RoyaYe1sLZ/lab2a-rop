@@ -1,0 +1,7 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 调试时崩溃产生的 core 文件
+core
+core.*

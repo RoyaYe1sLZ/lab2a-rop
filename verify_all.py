@@ -74,6 +74,7 @@ if __name__ == '__main__':
     run('e02', '02-ret2shellcode/exploit_ret2shellcode.py')
     run('e03', '03-ret2syscall/exploit_ret2syscall.py')
     run('e04', '04-ret2libc1/exploit_ret2libc1.py')
+    run('e05', '05-ret2csu/exploit_ret2csu.py')
 
     print()
     print('=' * 70)
